@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Von 👋</h1>
 
 <p align="center">
-  <strong>Juvarne Hinson | Software Quality Engineering Manager | SDET | Automation Architect</strong>
+  <strong>Juvarne Hinson | Senior Quality Engineer | SDET | Automation Architect</strong>
 </p>
 
 <p align="center">
@@ -18,18 +18,17 @@
 
 ## 👋 About Me
 
-I’m Von, a software quality engineering leader with hands-on experience across test automation, CI/CD, embedded systems, Android platforms, simulation, and system-level validation.
+I'm Von, a hands-on quality engineering leader with experience across test automation, CI/CD, embedded systems, Android platforms, simulation, and system-level validation.
 
-My work sits at the intersection of **quality strategy and software engineering**. I focus on building reliable systems that help teams detect risk earlier, investigate failures faster, and release software with greater confidence.
+My work sits at the intersection of **quality strategy, software engineering, and systems architecture**. I build tools and workflows that help teams identify risks earlier, reproduce failures, and make more informed release decisions.
 
-My approach to quality engineering emphasizes:
+I focus on:
 
-- Automation architecture that scales with the product
-- Deterministic and maintainable test design
-- CI/CD-integrated validation and quality gates
-- System-level debugging and artifact collection
-- Risk-based testing and release readiness
-- Practical tooling that improves engineering efficiency
+- Scalable test frameworks and developer-friendly QE tooling
+- Deterministic validation, repeatable test execution, and CI/CD quality gates
+- System-level debugging, diagnostic evidence, and root-cause investigation
+- Test traceability, immutable execution history, and release readiness
+- Technical leadership, mentoring, and practical process improvements
 
 > Testing should be treated as an engineering system, not a checklist.
 
@@ -37,75 +36,56 @@ My approach to quality engineering emphasizes:
 
 ## 🔧 Featured Projects
 
-### [SaaS Quality Automation Framework](https://github.com/jlh28145/saas-quality-automation-framework)
+### [QE Platform — Quality Engineering Management](https://github.com/jlh28145/qe-platform)
 
-A scalable Python automation framework built to demonstrate modern SDET and quality architecture practices across UI, API, and system validation.
+An open-source, Git-native test management platform for small QE teams working across software and embedded systems. Engineers define and review tests in Git, while engineers, technicians, and other operators can execute guided manual tests through a browser.
 
 **Highlights**
 
-- Playwright-based browser automation
-- Pytest fixtures, markers, and parametrized testing
-- API validation with Requests
-- Layered framework architecture
-- CI/CD-ready test execution
-- Deterministic test design
-- Maintainable reporting and configuration patterns
+- Version-controlled YAML cases and immutable, reusable test-plan snapshots
+- Manual execution history and automated JUnit result ingestion
+- Frozen software, environment, and device configurations for every run
+- Per-target coverage, cross-run comparison, and versioned release-readiness gates
+- OIDC authentication, PostgreSQL integrity constraints, automated tests, and reproducible Docker demo
+
+**Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, TypeScript, Pytest, Playwright, Docker, GitHub Actions
+
+[**v0.1.0 Release**](https://github.com/jlh28145/qe-platform/releases/tag/v0.1.0) · [Architecture & Tradeoffs](https://github.com/jlh28145/qe-platform/blob/main/docs/architecture/rationale.md) · [Demo Instructions](https://github.com/jlh28145/qe-platform/blob/main/docs/development/docker-demo.md)
+
+*Engineering MVP: evidence references are supported; video/log synchronization and file uploads remain future work.*
+
+### [SaaS Quality Automation Framework](https://github.com/jlh28145/saas-quality-automation-framework)
+
+A Python automation framework demonstrating maintainable UI and API validation, reusable fixtures, test organization, and CI-ready execution.
+
+**Highlights:** Playwright browser testing, Pytest fixtures/markers/parametrization, Requests API validation, and layered framework design.
 
 **Technologies:** Python, Pytest, Playwright, Requests, GitHub Actions
 
----
-
 ### [QA Event Artifact Generator](https://github.com/jlh28145/qa-event-artifact-generator)
 
-A Python CLI tool that converts long test recordings into event-based video clips with structured metadata.
+A Python CLI that converts long test recordings into event-based video clips with structured metadata, reducing the time spent searching for relevant moments during defect investigation.
 
-The project is designed to reduce the time engineers spend searching through recordings while investigating test failures, hardware events, and unexpected system behavior.
+**Highlights:** Event-based segmentation, structured artifact metadata, and automated output organization.
 
-**Highlights**
-
-- Event-based video segmentation
-- Structured artifact metadata
-- Command-line workflow
-- Automated output organization
-- Faster defect investigation and test review
-- Designed around real QA debugging workflows
-
-**Technologies:** Python, CLI tooling, video processing, structured metadata
-
----
+**Technologies:** Python, CLI tooling, video processing
 
 ### [ADB Bug Report Generator](https://github.com/jlh28145/ADB-Bug-Report-Generator)
 
-A command-line Android diagnostics utility that automates artifact collection for application, simulator, and embedded-system debugging.
+An Android diagnostics CLI that automates log collection and artifact packaging for application, simulator, and embedded-system debugging.
 
-**Highlights**
+**Highlights:** ADB diagnostics, compatibility-aware fallbacks, structured output, and defensive error handling.
 
-- Automated ADB log collection
-- Compatibility-aware command fallbacks
-- Device and application diagnostics
-- Structured artifact packaging
-- Defensive error handling
-- QA and SDET-focused architecture
-
-**Technologies:** Python, ADB, Android, CLI automation, system diagnostics
+**Technologies:** Python, ADB, Android, CLI automation
 
 ---
 
 ## 🚧 Current Engineering Focus
 
-I am currently expanding my portfolio around three areas:
-
-### Modern Test Automation
-
-Building production-style automation frameworks using Playwright, Pytest, API testing, reporting, and CI/CD quality gates.
-
-### Developer and QA Tooling
-
-Creating tools that reduce debugging time, improve artifact quality, and make test failures easier to investigate.
-
-### Intelligent Decision Systems
-
-Developing a dynasty fantasy football decision platform that combines structured data, configurable league rules, and analytical models to support roster and trade decisions.
+- **Quality engineering platforms:** Designing test management, execution traceability, release gates, and reusable tooling for small engineering teams.
+- **Developer and QA productivity:** Improving debugging workflows, diagnostic artifacts, automation architecture, and CI/CD feedback.
+- **AI-assisted engineering:** Exploring verifiable, human-reviewed workflows for code implementation, test generation, and technical review.
+- **Data and decision systems:** Developing personal analytics projects involving structured data, rules, and reproducible processing.
 
 ---
 
@@ -128,6 +108,8 @@ Developing a dynasty fantasy football decision platform that combines structured
 
 ### Engineering and Delivery
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -136,16 +118,7 @@ Developing a dynasty fantasy football decision platform that combines structured
 
 ### Quality Engineering
 
-- Test strategy and automation architecture
-- UI, API, integration, and system testing
-- Embedded and Android system validation
-- CI/CD pipeline integration
-- Test framework design
-- Defect investigation and root-cause analysis
-- Risk-based testing
-- Release readiness
-- Quality metrics and process improvement
-- Technical leadership and mentoring
+Test strategy and automation architecture · UI/API/integration/system testing · Embedded and Android validation · CI/CD quality gates · Test data and evidence management · Defect investigation · Risk-based testing · Release readiness · Technical mentoring
 
 ---
 
@@ -164,32 +137,15 @@ Design tools around real engineering workflows.
 
 ## 🚁 Beyond Traditional QA
 
-My background includes quality engineering and software development work involving:
+My background includes UAV and autonomous-system testing, PX4 simulation and flight validation, Android-based ground-control applications, hardware/software integration, Linux systems, C++ and legacy Fortran applications, aircraft training simulators, field investigations, and manual/automated flight testing.
 
-- UAV and autonomous-system testing
-- PX4 simulation and flight validation
-- Android-based ground-control applications
-- Hardware and software integration
-- Linux-based systems
-- C++ and legacy Fortran applications
-- Aircraft training simulators
-- Field issue investigation
-- Manual and automated flight testing
-
-This systems-oriented experience shapes how I approach software quality: failures rarely respect neat application boundaries, because software defects have no concern for organizational charts.
+That systems-oriented experience shapes how I approach quality: **failures rarely respect application or organizational boundaries.**
 
 ---
 
 ## 🎯 Professional Direction
 
-I am continuing to grow toward principal-level quality engineering, SDET, and quality architecture roles where I can:
-
-- Design organization-wide automation strategies
-- Build modern testing infrastructure
-- Improve CI/CD quality controls
-- Develop engineering productivity tools
-- Solve difficult system-level quality problems
-- Influence quality across the full software lifecycle
+I'm continuing to grow toward **Staff/Principal Quality Engineering, SDET, and Quality Architecture** roles focused on organization-wide automation strategy, dependable testing infrastructure, CI/CD quality controls, engineering productivity, and difficult system-level reliability problems.
 
 ---
 
