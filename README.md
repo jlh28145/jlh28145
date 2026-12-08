@@ -50,7 +50,7 @@ An open-source, Git-native test management platform for small QE teams working a
 
 **Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, TypeScript, Pytest, Playwright, Docker, GitHub Actions
 
-[**v0.1.0 Release**](https://github.com/jlh28145/qe-platform/releases/tag/v0.1.0) · [Architecture & Tradeoffs](https://github.com/jlh28145/qe-platform/blob/main/docs/architecture/rationale.md) · [Demo Instructions](https://github.com/jlh28145/qe-platform/blob/main/docs/development/docker-demo.md)
+[**🎬 Watch the 90-Second Product Walkthrough**](https://github.com/user-attachments/assets/ff3e8664-17f1-4bf8-8c2e-68d8b590e98f) · [v0.1.0 Release](https://github.com/jlh28145/qe-platform/releases/tag/v0.1.0) · [Architecture & Tradeoffs](https://github.com/jlh28145/qe-platform/blob/main/docs/architecture/rationale.md) · [Demo Instructions](https://github.com/jlh28145/qe-platform/blob/main/docs/development/docker-demo.md)
 
 *Engineering MVP: evidence references are supported; video/log synchronization and file uploads remain future work.*
 
