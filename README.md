@@ -16,25 +16,11 @@
 
 ---
 
-## 👋 About Me
-
-I'm Von, a hands-on quality engineering leader with experience across test automation, CI/CD, embedded systems, Android platforms, simulation, and system-level validation.
-
-My work sits at the intersection of **quality strategy, software engineering, and systems architecture**. I build tools and workflows that help teams identify risks earlier, reproduce failures, and make more informed release decisions.
-
-I focus on:
-
-- Scalable test frameworks and developer-friendly QE tooling
-- Deterministic validation, repeatable test execution, and CI/CD quality gates
-- System-level debugging, diagnostic evidence, and root-cause investigation
-- Test traceability, immutable execution history, and release readiness
-- Technical leadership, mentoring, and practical process improvements
-
-> Testing should be treated as an engineering system, not a checklist.
-
----
-
 ## 🔧 Featured Projects
+
+I build reliable test infrastructure and engineering tools across web, embedded,
+Android and system-level workflows. My focus is verifiable execution, useful
+failure evidence and release decisions that stand up to review.
 
 ### [QE Platform — Quality Engineering Management](https://github.com/jlh28145/qe-platform)
 
